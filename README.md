@@ -10,7 +10,7 @@ serving code:
 | Branch | Target | Cost | Status |
 |---|---|---|---|
 | `main` | HF Spaces / local docker (self-hostable) | free | original target |
-| `aws-serverless` | AWS Lambda + S3 + DynamoDB, Kaggle-orchestrated retraining | ≤ $5/month | build in progress |
+| `aws-serverless` | AWS Lambda + S3 + DynamoDB, Kaggle-orchestrated retraining | ≤ $5/month | done |
 
 Only `infra/`-level deployment config and a handful of pluggable
 storage backends differ between them — model code, calibration,
